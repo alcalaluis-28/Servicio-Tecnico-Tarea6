@@ -1,0 +1,4 @@
+/* Ajustes básicos */
+body { scroll-behavior: smooth; }
+header .btn { min-width: 180px; }
+#servicios .card-title { font-weight: 700; }
